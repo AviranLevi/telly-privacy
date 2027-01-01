@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lipsealed: talk about every episode without reading ahead</title>
-<meta name="description" content="Track what you watch and read what people said about each episode, only up to where you are. Comments from further ahead are never sent to your phone. Bring your TV Time or Netflix history.">
+<meta name="description" content="Track what you watch and read what people said about each episode, only up to where you are. Comments from further ahead are never sent to your phone. Bring your TV Time or Netflix history, or connect Stremio or Nuvio.">
 <link rel="canonical" href="https://lipsealed.app/">
 <link rel="icon" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -166,7 +166,7 @@
     .strip.can-left .strip-nav.prev, .strip.can-right .strip-nav.next { opacity: 1; pointer-events: auto; }
   }
 
-  /* Coming from TV Time: three real steps, numbered like the Top 10. */
+  /* Coming from TV Time, and Stremio and Nuvio: three real steps each, numbered like the Top 10. */
   .move { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: start; }
   .steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: 1.4rem; }
   .steps li { counter-increment: step; display: grid; grid-template-columns: 3rem 1fr; gap: .9rem; align-items: start; }
@@ -222,6 +222,7 @@
     <a class="brand" href="/"><img src="/assets/icon-192.png" alt="" width="34" height="34">Lipsealed</a>
     <nav>
       <a href="#tv-time"><span class="optional">Coming f</span><span class="short">F</span>rom TV Time</a>
+      <a class="optional" href="#stremio">Stremio and Nuvio</a>
       <a class="optional" href="/privacy-policy/">Privacy</a>
     </nav>
   </header>
@@ -296,6 +297,22 @@
           <li><div><b>Choose the export you saved</b><span>The .zip works as it is, or pick the files inside it.</span></div></li>
           <li><div><b>Check what was found</b><span>Untick anything that isn’t yours, like a shared profile’s shows.</span></div></li>
           <li><div><b>Import</b><span>Your library, progress and Up Next fill in. Changed your mind? Undo the whole import in Settings.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="stremio" aria-labelledby="stremio-title">
+      <div class="move">
+        <div>
+          <h2 id="stremio-title">Watching on Stremio or Nuvio?</h2>
+          <p class="intro">Add Lipsealed to either one, and the episodes and films you finish there are marked as watched here. Up Next moves on, and the comments for that episode open up.</p>
+          <p class="aside">We’re told what you play and how far you get, never where the video comes from. Recent plays are deleted after 30 days, and you can disconnect at any time.</p>
+          <p class="note">On a computer, an episode Stremio starts by itself isn’t marked yet. Lipsealed doesn’t provide any video, and isn’t affiliated with Stremio or Nuvio.</p>
+        </div>
+        <ol class="steps">
+          <li><div><b>Get your link</b><span>In Lipsealed, open Settings, then Stremio and Nuvio, and connect. The link is private to you.</span></div></li>
+          <li><div><b>Add it where you watch</b><span>Paste it in Stremio’s add-ons search box, or in Nuvio under Content &amp; Discovery, Addons.</span></div></li>
+          <li><div><b>Press play</b><span>Finish an episode and it’s marked. Skip to the end and it isn’t. Got one wrong? Undo it in the app.</span></div></li>
         </ol>
       </div>
     </section>
