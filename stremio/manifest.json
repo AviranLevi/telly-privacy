@@ -1,0 +1,16 @@
+{
+  "id": "app.lipsealed.stremio",
+  "version": "1.0.0",
+  "name": "Lipsealed",
+  "description": "Marks what you finish watching here as watched in Lipsealed, the app for tracking shows and films and talking about each episode without spoilers. Needs the free Lipsealed app on your phone. It adds no streams, and is never told where a video comes from.",
+  "logo": "https://lipsealed.app/assets/icon-192.png",
+  "contactEmail": "support@lipsealed.app",
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "resources": [
+    { "name": "player", "types": ["movie", "series"], "idPrefixes": ["tt"] },
+    { "name": "library", "types": ["movie", "series"], "idPrefixes": ["tt"] }
+  ],
+  "catalogs": [],
+  "behaviorHints": { "configurable": true, "configurationRequired": true }
+}
